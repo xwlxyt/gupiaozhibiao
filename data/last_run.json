@@ -1,16 +1,10 @@
 {
-  "run_at": "2026-12-12 09:14:08",
-  "latest_before": "2026-12-10",
+  "run_at": "2026-12-12 10:41:29",
+  "latest_before": "2026-12-11",
   "latest_after": "2026-12-11",
-  "changed": true,
-  "skipped": false,
-  "push_results": [
-    {
-      "channel": "Server酱",
-      "ok": true,
-      "msg": "ok"
-    }
-  ],
-  "push_line": "✅ Server酱",
-  "seconds": 611
+  "changed": false,
+  "skipped": true,
+  "push_results": [],
+  "push_line": "⏭ 今日无需更新（最新交易日 2026-12-11），未推送",
+  "seconds": 1
 }
